@@ -1,0 +1,15 @@
+[
+  {
+    "title": "ZERO TWO",
+    "episodes": [
+      { "title": "Episode 1", "vid": "videos/vid1.mp4" },
+      { "title": "Episode 2", "vid": "videos/vid2.mp4" }
+    ]
+  },
+  {
+    "title": "Sample Anime",
+    "episodes": [
+      { "title": "Episode 1", "vid": "videos/Download.mp4" }
+    ]
+  }
+]
