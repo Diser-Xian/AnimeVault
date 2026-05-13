@@ -12,6 +12,10 @@ const urlsToCache = [
   '/animelist.json',
   '/data/animeLibrary.json',
   // Add more assets if needed
+  '/videos/vid1.mp4',
+  '/videos/vid2.mp4',
+  '/videos/Download.mp4',
+  '/pictures/Screenshot 2026-05-08 222925.png',
 ];
 
 self.addEventListener('install', event => {

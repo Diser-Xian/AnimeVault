@@ -259,6 +259,7 @@ a:hover{
 /* MOBILE */
 @media (max-width: 900px){
 
+
     .vidContainer{
         width: 100%;
 
@@ -278,5 +279,14 @@ a:hover{
 
     footer{
         align-items: center;
+    }
+}
+@media (max-width: 470px){
+     header{
+        padding: 0.2rem;
+        font-size: 0.5em;
+    }
+    header select{
+        padding: 0.5em;
     }
 }
