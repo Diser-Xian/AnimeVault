@@ -33,6 +33,16 @@
     </main>
     
     <footer>
+
+            <script>
+                if ('serviceWorker' in navigator) {
+                    window.addEventListener('load', function() {
+                        navigator.serviceWorker.register('/service-worker.js').catch(function(error) {
+                            console.log('ServiceWorker registration failed:', error);
+                        });
+                    });
+                }
+            </script>
         <p>Random Anime Decider is a lightweight anime discovery web app built for people who never know what to watch next. With a single click, the app randomly selects an anime and instantly loads its available episodes in a clean, responsive interface. Designed using vanilla HTML, CSS, and JavaScript, the project focuses on dynamic content rendering, asynchronous JSON fetching, responsive layouts, and interactive media playback — all without external frameworks.
         </p>
         <a href="">Github</a> <a href="">Frontend Mentor</a>
