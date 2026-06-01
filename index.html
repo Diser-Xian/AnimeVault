@@ -3,51 +3,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>random-anime-watch</title>
+    <title>AnimeVault</title>
     <link rel="stylesheet" href="style.css">
     
     <script type="module" src="scripts/main.js" defer></script>
 </head>
 
 <body>
+    <div class="app-container">
+        <header>
+            <h1 class="name">AnimeVault</h1>
+            <select id="animeselect">
+                <option value="" >anaime</option>
+            </select>
+        </header>
 
-    <header>
-        <h1 class="name">Anime List</h1>
-        <select id="animeselect">
-            <option value="" >anaime</option>
-        </select>
-    </header>
+        <main>
+        <!-- bnnnnnj ovb   -->
+        <video id="videocontainer" poster="pictures/Screenshot 2026-05-08 222925.png" autoplay controls controlsList="nodownload" class="vidContainer">
+            <source src="videos/zero-two-episode-1.mp4" type="video/mp4" id="vidSrc">
+        </video>
+        <div class="card" id="idcard">
+            <h1 id="title">RANDOM ANIME DECIDER</h1>
+            <!-- <p>Bored? Click me👇</p> -->
+            <section id="episodeSection">
+            </section>
+            <p>Bored? Click me👇</p>
+            <button class="btn" id="generateBtn">WATCH</button>
+        </div>
+        </main>
+        
+        <footer>
 
-    <main>
-    <!-- bnnnnnj ovb   -->
-    <video id="videocontainer" poster="pictures/Screenshot 2026-05-08 222925.png" autoplay controls class="vidContainer">
-        <source src="videos/205733-927672950_medium.mp4" type="video/mp4" id="vidSrc">
-    </video>
-    <div class="card" id="idcard">
-        <h1 id="title">RANDOM-ANIME-DECIDER</h1>
-        <p>Bored? Click me👇</p>
-        <section id="episodeSection">
-        </section>
-        <button class="btn" id="generateBtn">WATCH</button>
-    </div>
-    </main>
-    
-    <footer>
-
-            <script>
-                if ('serviceWorker' in navigator) {
-                    window.addEventListener('load', function() {
-                        navigator.serviceWorker.register('/service-worker.js').catch(function(error) {
-                            console.log('ServiceWorker registration failed:', error);
+                <script>
+                    if ('serviceWorker' in navigator) {
+                        window.addEventListener('load', function() {
+                            navigator.serviceWorker.register('/service-worker.js').catch(function(error) {
+                                console.log('ServiceWorker registration failed:', error);
+                            });
                         });
-                    });
-                }
-            </script>
-        <p>Random Anime Decider is a lightweight anime discovery web app built for people who never know what to watch next. With a single click, the app randomly selects an anime and instantly loads its available episodes in a clean, responsive interface. Designed using vanilla HTML, CSS, and JavaScript, the project focuses on dynamic content rendering, asynchronous JSON fetching, responsive layouts, and interactive media playback — all without external frameworks.
-        </p>
-        <a href="">Github</a> <a href="">Frontend Mentor</a>
-    </footer>
+                    }
+                </script>
+            <p>Random Anime Decider is a lightweight anime discovery web app built for people who never know what to watch next. With a single click, the app randomly selects an anime and instantly loads its available episodes in a clean, responsive interface. Designed using vanilla HTML, CSS, and JavaScript, the project focuses on dynamic content rendering, asynchronous JSON fetching, responsive layouts, and interactive media playback — all without external frameworks.
+            </p>
+            <div class="link-container">
+                <a href="https://github.com/Diser-Xian/AnimeVault" noreferrer noopener>Github</a> 
+                <a href="https://www.frontendmentor.io/profile/Diser-Xian" noreferrer noopener>Frontend Mentor</a>
+            </div>
+        </footer>
     
+    </div>
 
 </body>
 </html>

@@ -1,15 +1,27 @@
 [
   {
-    "title": "ZERO TWO",
+    "title": "Sample Anime",
     "episodes": [
-      { "title": "Episode 1", "vid": "videos/vid1.mp4" },
-      { "title": "Episode 2", "vid": "videos/vid2.mp4" }
+      { "title": "Episode 1", "vid": "videos/sample-anime-episode-1.mp4" },
+       { "title": "Episode 1", "vid": "videos/zero-two-episode-1.mp4" },
+      { "title": "Episode 2", "vid": "videos/zero-two-episode-2.mp4" }
     ]
   },
   {
-    "title": "Sample Anime",
+    "title": "Sousou no Frieren",
     "episodes": [
-      { "title": "Episode 1", "vid": "videos/Download.mp4" }
+      { "title": "Episode 01", "vid": "videos/AnimePahe_Sousou_no_Frieren_-_01_BD_360p_SEV.mp4" },
+      { "title": "Episode 02", "vid": "videos/AnimePahe_Sousou_no_Frieren_-_02_BD_360p_SEV.mp4" },
+      { "title": "Episode 03", "vid": "videos/AnimePahe_Sousou_no_Frieren_-_03_BD_360p_SEV.mp4" },
+      { "title": "Episode 04", "vid": "videos/AnimePahe_Sousou_no_Frieren_-_04_BD_360p_SEV.mp4" },
+      { "title": "Episode 05", "vid": "videos/AnimePahe_Sousou_no_Frieren_-_05_BD_360p_SEV.mp4" },
+      { "title": "Episode 06", "vid": "videos/AnimePahe_Sousou_no_Frieren_-_06_BD_360p_SEV.mp4" },
+      { "title": "Episode 07", "vid": "videos/AnimePahe_Sousou_no_Frieren_-_07_BD_360p_SEV.mp4" },
+      { "title": "Episode 08", "vid": "videos/AnimePahe_Sousou_no_Frieren_-_08_BD_360p_SEV.mp4" },
+      { "title": "Episode 09", "vid": "videos/AnimePahe_Sousou_no_Frieren_-_09_BD_360p_SEV.mp4" },
+      { "title": "Episode 10", "vid": "videos/AnimePahe_Sousou_no_Frieren_-_10_BD_360p_SEV.mp4" },
+      { "title": "Episode 11", "vid": "videos/AnimePahe_Sousou_no_Frieren_-_11_BD_360p_SEV.mp4" },
+      { "title": "Episode 12", "vid": "videos/AnimePahe_Sousou_no_Frieren_-_12_BD_360p_SEV.mp4" }
     ]
   }
 ]

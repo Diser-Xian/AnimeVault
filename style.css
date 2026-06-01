@@ -1,17 +1,17 @@
-:root{
-    --bg-main: hsl(34, 82%, 10%);
-    --bg-card: hsla(0, 0%, 20%, 0.1);
+:root {
+    --bg-main: hsl(230, 25%, 10%);
+    --bg-card: hsla(230, 20%, 18%, 0.5);
 
-    --text-main: rgb(209, 128, 21);
-    --text-secondary: hsl(23, 86%, 48%);
-    --text-dark: hsl(23, 86%, 10%);
+    --text-main: hsl(220, 30%, 92%);
+    --text-secondary: hsl(225, 20%, 75%);
+    --text-dark: hsl(230, 25%, 10%);
 
-    --accent-main: rgb(209, 128, 11);
-    --accent-hover: hsl(34, 82%, 45%);
-    --accent-shadow: hsl(35, 65%, 32%);
+    --accent-main: hsl(250, 70%, 65%);
+    --accent-hover: hsl(250, 70%, 72%);
+    --accent-shadow: hsla(250, 70%, 65%, 0.35);
 
-    --shadow-main: rgb(209, 128, 11);
-    --shadow-inner: rgba(138, 85, 10, 0.849);
+    --shadow-main: hsla(230, 40%, 5%, 0.6);
+    --shadow-inner: hsla(250, 50%, 30%, 0.4);
 }
 
 *{
@@ -23,9 +23,10 @@
 
 body{
     min-height: 100vh;
-
     display: flex;
     flex-direction: column;
+    align-items: center ;
+    justify-content: center;
 
     gap: 2rem;
 
@@ -35,14 +36,29 @@ body{
 
     color: var(--text-main);
 }
+
+.app-container{
+    width: min(100%, 2600px);
+    
+}
+
+
+
+
 header{
     display: flex;
     justify-content: space-between;
+    align-items: center;
     border-radius: 1rem;
     border-width: 2px solid var(--accent-main);
     box-shadow: inset 0 -20px 50px var(--accent-shadow);
     padding: 1rem;
 }
+
+.name{
+    font-size: 1.5rem;
+}
+
 
 select{
     background: none;
@@ -116,7 +132,7 @@ main{
 
     scrollbar-width: none;
 
-    overscroll-behavior: contain;
+    overscroll-behavior: auto;
 }
 
 /* TITLE */
@@ -213,9 +229,9 @@ p{
 
 /* FOOTER */
 footer{
-    border-top: 2px solid var(--text-main);
+    border-top: 2px solid var(--bg-card);
 
-    box-shadow: 0 -5px 20px var(--text-main);
+    box-shadow: 0 -5px 10px var(--shadow-main);
 
     background: var(--bg-card);
 
@@ -228,6 +244,13 @@ footer{
 
     gap: 1rem;
 }
+.link-container{
+    display: flex;
+    
+    gap: 16px;
+
+}
+
 
 a{
     text-decoration: none;
@@ -236,7 +259,8 @@ a{
 
     background-color: var(--accent-main);
 
-    width: 200px;
+    width: 100%;
+    max-width: 200px;
 
     padding: 0.5em;
 
@@ -280,9 +304,18 @@ a:hover{
     footer{
         align-items: center;
     }
+
+    .link-container{
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+    }
 }
 @media (max-width: 470px){
      header{
         padding: 0.5rem;
+    }
+    select{
+        width: 8rem;
     }
 }
